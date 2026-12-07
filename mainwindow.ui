@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Data Text Editor</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QTabWidget" name="files">
+      <property name="currentIndex">
+       <number>-1</number>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuDosya">
+    <property name="title">
+     <string>Dosya</string>
+    </property>
+    <addaction name="actionA"/>
+    <addaction name="actionOlu_tur"/>
+   </widget>
+   <widget class="QMenu" name="menuG_r_n_m">
+    <property name="title">
+     <string>Görünüm</string>
+    </property>
+    <addaction name="actionSiyah"/>
+    <addaction name="actionBeyaz"/>
+    <addaction name="actionGri_Karanl_k"/>
+    <addaction name="actionGri_Ayd_nl_k"/>
+    <addaction name="actionK_rm_z_Karanl_k"/>
+    <addaction name="actionK_rm_z_Ayd_nl_k"/>
+    <addaction name="actionYe_il_Karanl_k"/>
+    <addaction name="actionYe_il_Ayd_nl_k"/>
+    <addaction name="actionMavi_Karanl_k"/>
+    <addaction name="actionMavi_Ayd_nl_k"/>
+    <addaction name="actionCamg_be_i_Karanl_k"/>
+    <addaction name="actionCamg_be_i_Ayd_nl_k"/>
+    <addaction name="actionTuruncu_Karanl_k"/>
+    <addaction name="actionTuruncu_Ayd_nl_k"/>
+    <addaction name="actionSar_Karanl_k"/>
+    <addaction name="actionSar_Ayd_nl_k"/>
+    <addaction name="actionMor_Karanl_k"/>
+    <addaction name="actionMor_Ayd_nl_k"/>
+    <addaction name="actionVarsay_lan"/>
+   </widget>
+   <addaction name="menuDosya"/>
+   <addaction name="menuG_r_n_m"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionA">
+   <property name="text">
+    <string>Aç</string>
+   </property>
+  </action>
+  <action name="actionOlu_tur">
+   <property name="text">
+    <string>Oluştur</string>
+   </property>
+  </action>
+  <action name="actionSiyah">
+   <property name="text">
+    <string>Siyah</string>
+   </property>
+  </action>
+  <action name="actionBeyaz">
+   <property name="text">
+    <string>Beyaz</string>
+   </property>
+  </action>
+  <action name="actionGri_Karanl_k">
+   <property name="text">
+    <string>Gri(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionGri_Ayd_nl_k">
+   <property name="text">
+    <string>Gri(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionK_rm_z_Karanl_k">
+   <property name="text">
+    <string>Kırmızı(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionK_rm_z_Ayd_nl_k">
+   <property name="text">
+    <string>Kırmızı(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionYe_il_Karanl_k">
+   <property name="text">
+    <string>Yeşil(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionYe_il_Ayd_nl_k">
+   <property name="text">
+    <string>Yeşil(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionMavi_Karanl_k">
+   <property name="text">
+    <string>Mavi(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionMavi_Ayd_nl_k">
+   <property name="text">
+    <string>Mavi(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionCamg_be_i_Karanl_k">
+   <property name="text">
+    <string>Camgöbeği(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionCamg_be_i_Ayd_nl_k">
+   <property name="text">
+    <string>Camgöbeği(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionTuruncu_Karanl_k">
+   <property name="text">
+    <string>Turuncu(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionTuruncu_Ayd_nl_k">
+   <property name="text">
+    <string>Turuncu(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionSar_Karanl_k">
+   <property name="text">
+    <string>Sarı(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionSar_Ayd_nl_k">
+   <property name="text">
+    <string>Sarı(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionMor_Karanl_k">
+   <property name="text">
+    <string>Mor(Karanlık)</string>
+   </property>
+  </action>
+  <action name="actionMor_Ayd_nl_k">
+   <property name="text">
+    <string>Mor(Aydınlık)</string>
+   </property>
+  </action>
+  <action name="actionVarsay_lan">
+   <property name="text">
+    <string>Varsayılan</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
